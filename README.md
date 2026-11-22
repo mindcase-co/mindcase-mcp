@@ -2,6 +2,7 @@
 
 [![Tests](https://github.com/mindcase-co/mindcase-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/mindcase-co/mindcase-mcp/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
+[![AllMCPs Verified](https://allmcps.com/api/badge/mindcase)](https://allmcps.com/mcp/mindcase?verify=4b194150-c257-4bbf-91b9-2a1698537f75)
 
 Give Claude, Cursor or any MCP client **249 web data APIs** with one API key: LinkedIn, Instagram, TikTok, YouTube, X, Reddit, Google Maps, Amazon, quick-commerce apps, job boards, review sites, SEC filings and more. Every API returns clean, structured JSON rows, and you pay per row.
 
