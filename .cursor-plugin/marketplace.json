@@ -1,0 +1,17 @@
+{
+  "name": "mindcase",
+  "owner": {
+    "name": "Mindcase",
+    "email": "team@mindcase.co"
+  },
+  "metadata": {
+    "description": "Mindcase web data for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "mindcase",
+      "source": "./plugins/mindcase",
+      "description": "Find and run 260+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) and get JSON rows back."
+    }
+  ]
+}
