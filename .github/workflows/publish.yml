@@ -1,0 +1,23 @@
+name: Publish to PyPI
+
+# Push a tag matching the version in src/mindcase_mcp/__init__.py (v1.0.0).
+# Uses PyPI trusted publishing, so there is no token to store.
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v4
+      - run: uv venv && uv pip install -e ".[test]" && uv run --no-project pytest -q tests
+      - run: uv build
+      - name: Tag must match the package version
+        run: test -f "dist/mindcase_mcp-${GITHUB_REF_NAME#v}-py3-none-any.whl"
+      - uses: pypa/gh-action-pypi-publish@release/v1
