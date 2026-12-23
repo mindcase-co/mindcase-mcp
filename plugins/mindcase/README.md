@@ -34,7 +34,7 @@ The server has five tools:
 
 ## Cost
 
-Mindcase is a paid service with a prepaid balance. Most APIs charge per row delivered. A few also charge a fee per search page, which can apply even when a search finds nothing. Some datasets are free. Claude can look up each API's price before running it. Calls refused for bad parameters are not charged. If a run stops partway, you pay only for the rows delivered. See [pricing for each API](https://mindcase.co/api).
+Mindcase is a paid service with a prepaid balance. Most APIs charge per row delivered. A few also charge a search fee, per run or per page, which can apply even when a search finds nothing. Some datasets are free. Claude can look up each API's price before running it. Calls refused for bad parameters are not charged. If a run stops partway, you pay for the rows delivered and any search fee. See [pricing for each API](https://mindcase.co/api).
 
 ## Data
 
