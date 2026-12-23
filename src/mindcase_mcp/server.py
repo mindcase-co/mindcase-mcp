@@ -39,7 +39,7 @@ TERMINAL = ("completed", "failed", "cancelled", "rejected_balance")
 mcp = FastMCP(
     "mindcase",
     instructions=(
-        "Mindcase is a web data API: 240+ ready-made APIs that return structured JSON rows "
+        "Mindcase is a web data API: 260+ ready-made APIs that return structured JSON rows "
         "from LinkedIn, Instagram, TikTok, YouTube, X, Reddit, Google Maps, Amazon, "
         "quick-commerce apps, job boards, review sites, SEC filings and more. Pricing is per row.\n"
         "Workflow: list_agents(search=...) to find the API, get_agent_schema to read its "

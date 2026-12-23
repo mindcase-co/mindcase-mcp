@@ -5,7 +5,7 @@ description: Pull structured web data (LinkedIn, Instagram, TikTok, YouTube, X, 
 
 # Mindcase web data
 
-Mindcase is one REST API with 249 ready-made data APIs. Each returns clean JSON rows. Pricing is per row, and failed runs are free.
+Mindcase is one REST API with 260+ ready-made data APIs. Each returns clean JSON rows. Pricing is per row, and failed runs are free.
 
 ## Setup
 

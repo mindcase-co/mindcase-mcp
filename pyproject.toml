@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "mindcase-mcp"
 dynamic = ["version"]
-description = "MCP server for Mindcase: 249 web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs and more) for Claude, Cursor and any MCP client."
+description = "MCP server for Mindcase: 260+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs and more) for Claude, Cursor and any MCP client."
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
