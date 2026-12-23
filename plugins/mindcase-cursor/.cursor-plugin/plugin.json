@@ -2,7 +2,7 @@
   "name": "mindcase",
   "displayName": "Mindcase",
   "version": "1.0.0",
-  "description": "Find and run 260+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) and get JSON rows back.",
+  "description": "Find and run 250+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) and get JSON rows back.",
   "author": {
     "name": "Mindcase",
     "email": "team@mindcase.co"
@@ -17,7 +17,7 @@
     "social-media",
     "reviews"
   ],
-  "logo": "plugins/mindcase/assets/logo.png",
+  "logo": "plugins/mindcase-cursor/assets/logo.png",
   "variables": {
     "type": "object",
     "properties": {

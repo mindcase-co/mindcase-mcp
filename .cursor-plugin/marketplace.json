@@ -10,8 +10,8 @@
   "plugins": [
     {
       "name": "mindcase",
-      "source": "./plugins/mindcase",
-      "description": "Find and run 260+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) and get JSON rows back."
+      "source": "./plugins/mindcase-cursor",
+      "description": "Find and run 250+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) and get JSON rows back."
     }
   ]
 }
