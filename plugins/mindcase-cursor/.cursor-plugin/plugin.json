@@ -1,0 +1,34 @@
+{
+  "name": "mindcase",
+  "displayName": "Mindcase",
+  "version": "1.0.0",
+  "description": "Find and run 250+ web data APIs (LinkedIn, Instagram, TikTok, Google Maps, Amazon, reviews, jobs, SEC filings) and get JSON rows back.",
+  "author": {
+    "name": "Mindcase",
+    "email": "support@mindcase.co"
+  },
+  "homepage": "https://mindcase.co",
+  "repository": "https://github.com/mindcase-co/mindcase-mcp",
+  "license": "MIT",
+  "keywords": [
+    "web-data",
+    "mcp",
+    "lead-generation",
+    "social-media",
+    "reviews"
+  ],
+  "logo": "plugins/mindcase-cursor/assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "MINDCASE_API_KEY": {
+        "type": "string",
+        "title": "Mindcase API key",
+        "description": "Create one at console.mindcase.co"
+      }
+    },
+    "required": [
+      "MINDCASE_API_KEY"
+    ]
+  }
+}

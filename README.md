@@ -5,7 +5,7 @@
 [![AllMCPs Verified](https://allmcps.com/api/badge/mindcase)](https://allmcps.com/mcp/mindcase?verify=4b194150-c257-4bbf-91b9-2a1698537f75)
 [![mindcase-co/mindcase-mcp MCP server](https://glama.ai/mcp/servers/mindcase-co/mindcase-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mindcase-co/mindcase-mcp)
 
-Give Claude, Cursor or any MCP client **260+ web data APIs** with one API key: LinkedIn, Instagram, TikTok, YouTube, X, Reddit, Google Maps, Amazon, quick-commerce apps, job boards, review sites, SEC filings and more. Every API returns clean, structured JSON rows, and you pay per row.
+Give Claude, Cursor or any MCP client **250+ web data APIs** with one API key: LinkedIn, Instagram, TikTok, YouTube, X, Reddit, Google Maps, Amazon, quick-commerce apps, job boards, review sites, SEC filings and more. Every API returns clean, structured JSON rows, and you pay per row.
 
 Ask your agent things like:
 

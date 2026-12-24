@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mindcase": {
+      "url": "https://mcp.mindcase.co",
+      "headers": {
+        "Authorization": "Bearer ${MINDCASE_API_KEY}"
+      }
+    }
+  }
+}
