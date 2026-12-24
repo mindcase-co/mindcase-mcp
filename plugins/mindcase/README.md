@@ -48,6 +48,7 @@ See the [privacy policy](https://mindcase.co/privacy) and [terms](https://mindca
 
 - **"Needs authentication":** sign in again from `/mcp` in Claude Code, or from Connectors in the Claude app.
 - **Balance too low:** top up at https://console.mindcase.co/account?tab=billing.
+- **The Mindcase tools are missing:** if you also added Mindcase as a connector in your Claude account, sign in to that connector too. In some setups Claude uses it instead of the plugin's own connection.
 - **A run is still going:** ask Claude to fetch the results again in a minute. This does not start or charge for a second run.
 
 Help: https://mindcase.co/support or support@mindcase.co. Report security problems to tech@mindcase.co.
