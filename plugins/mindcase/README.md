@@ -30,11 +30,11 @@ The server has five tools:
 - Find 50 dental clinics in Austin on Google Maps that have no website.
 - Pull the last 200 Trustpilot reviews for notion.so and group the complaints.
 - Show me insider trades at Apple from the last 30 days.
-- List free startup directories where I can submit my product.
+- Get 10 AI tool directories from Mindcase's free startup directories dataset.
 
 ## Cost
 
-Mindcase is a paid service with a prepaid balance. Most APIs charge per row delivered. A few also charge a search fee, per run or per page, which can apply even when a search finds nothing. Some datasets are free. Claude can look up each API's price before running it. Calls refused for bad parameters are not charged. If a run stops partway, you pay for the rows delivered and any search fee. See [pricing for each API](https://mindcase.co/api).
+Mindcase is a paid service with a prepaid balance. Most APIs charge per row delivered. A few also charge a search fee, per run or per page, which can apply even when a search finds nothing. Optional extras, such as images, can cost more. Some datasets are free. The plugin tells Claude to state the expected cost and wait for your yes before a paid run, unless you already approved it, set a budget, or set up an automated job that asks for the run. Calls refused for bad parameters are not charged. If a run stops partway, you pay for the rows delivered and any search fee. See [pricing for each API](https://mindcase.co/api).
 
 ## Data
 
