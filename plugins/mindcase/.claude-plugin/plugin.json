@@ -17,7 +17,7 @@
     "social-media",
     "reviews"
   ],
-  "icon": "assets/logo.png",
+  "icon": "./assets/logo.png",
   "documentationUrl": "https://docs.mindcase.co/mcp-server",
   "supportUrl": "https://mindcase.co/support",
   "privacyPolicyUrl": "https://mindcase.co/privacy",
